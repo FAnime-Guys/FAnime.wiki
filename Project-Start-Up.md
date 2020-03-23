@@ -5,7 +5,7 @@
 
 ## Management Tools:
 
-* Git repository management - Sourcetree
-* Planning Diagrams - Draw IO
+* Git repository management - Sourcetree (https://www.sourcetreeapp.com/)
+* Planning Diagrams - Draw IO (https://www.draw.io/)
 
 
